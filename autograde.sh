@@ -5,7 +5,7 @@
 # =========================================
 
 # CONFIGURATION
-EXAM_DIR="$HOME/linux-exam"
+EXAM_DIR="$HOME/linux_exam"
 HISTORY_FILE="$HOME/.bash_history"
 TOTAL_SCORE=0
 MAX_SCORE=100
